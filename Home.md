@@ -1,4 +1,6 @@
-Welcome to the Fotoblog wiki!
+# Welcome to the Fotoblog wiki!
+
+![foto blog](http://img.ephoto.sk/data/users//19112/photos/eb1234e4fe3a4efacbf2c3d5342ece449a3452c2.jpg)
 
 ### Authors
 Martin Horváth(396525) & Michal Mašír(436357)
@@ -15,5 +17,3 @@ This Fotoblog is a improved blog, with additional functionality like organizing 
 
 ### Installation/administration:
 Just pull the repositary, run "bundle install" and then run "rake db:migrate". This basic configuration is set up ready for Heroku hosting, and Amazon s3 storage. 
-
-![foto blog](http://img.ephoto.sk/data/users//19112/photos/eb1234e4fe3a4efacbf2c3d5342ece449a3452c2.jpg)
